@@ -210,6 +210,10 @@ section.s{ padding:clamp(56px,8vw,100px) 0 0; }
 
 footer{ margin-top:clamp(60px,8vw,100px); background:var(--ink); color:#C9CBE8; padding:34px 0 calc(34px + env(safe-area-inset-bottom,0px)); font-size:14px; }
 footer .wrap{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:14px; }
+/* Copyright notice in the existing site footer */
+footer .copyright-notice{ flex:0 0 100%; min-width:0; border-top:1px solid rgba(201,203,232,.28); padding-top:14px; margin-top:4px; font-size:13px; line-height:1.55; overflow-wrap:break-word; }
+footer .copyright-notice p + p{ margin-top:5px; }
+
 footer b{ color:var(--paper); font-family:var(--display); font-weight:600; font-size:18px; }
 
 /* help / volunteers */
@@ -1410,6 +1414,10 @@ a.advcard:hover{ border-color:var(--blue); }
 <p>Now: a monthly Clocking In letter, and talks with student chapters. Next: establish nonprofit status and an advisory board. Then: launch a mentorship network, bring outreach to underserved communities, and advocate for funding of OEM residency programs. In the future, the George Robinson Award will help cover residency application costs for a medical student pursuing OEM.</p>
 <h2>Contact</h2>
 <p>Want to request a talk or help out? Reach us on <a href="https://www.instagram.com/oematlas">Instagram (@oematlas)</a>, <a href="https://www.linkedin.com/company/oem360">LinkedIn</a> or by email at oem360@outlook.com.</p>
+<div style="border-top:1px solid var(--rule);margin-top:24px;padding-top:14px;font-size:13px;line-height:1.55">
+<p>© 2026 Aniya Elliott. All rights reserved.</p>
+<p>OEM360™ is an independently developed educational initiative. Unauthorized reproduction or distribution of original proprietary materials is prohibited, except as permitted by law.</p>
+</div>
 </main></div>
 <script>
 (() => {
@@ -1951,6 +1959,10 @@ ${L !== 'en' ? `<div class="wrap"><p class="mtnote">${t.mt}</p></div>` : ''}
   <div class="wrap">
     <span><b>OEM360</b><br><small class="disc">${t.founderS}<br>${t.disc}</small></span>
     <span>${t.contact}: <a href="mailto:${EMAIL}" style="color:var(--paper)">${EMAIL}</a><br>${t.preview} <br><small class="credit">Photos: <a href="https://unsplash.com" style="color:var(--paper)" rel="noopener">Unsplash</a></small></span>
+    <div class="copyright-notice">
+      <p>© 2026 Aniya Elliott. All rights reserved.</p>
+      <p>OEM360™ is an independently developed educational initiative. Unauthorized reproduction or distribution of original proprietary materials is prohibited, except as permitted by law.</p>
+    </div>
   </div>
 </footer>
 <nav class="tabbar" aria-label="${TB.map}">${TABKEYS.map(k => `<button type="button" data-tab="${k}" ${k === tab ? 'aria-current="page"' : ''}><svg viewBox="0 0 24 24" aria-hidden="true">${TBICON[k]}</svg><span>${TB[k][0]}</span></button>`).join('')}</nav>`);
